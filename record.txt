@@ -1,0 +1,14 @@
+Name: , Phone: , Gender: , Telephone: , Payment: ,
+ Food: 1Name: , Phone: , Gender: , Telephone: , Payment: , Food: 1
+Name: , Phone: , Gender: , Telephone: , Payment: , Food: 1
+namevalue.get(),  phonevalue.get(), gendervalue.get(),telephonevalue.get(),paymentvalue.get(),foodservicevalue.get()
+('', '', '', '', '', 1)
+('', '', '', '', '', 1)
+('', '', '', '', '', 1)
+('VIRAT', '2222', 'MALE', '565656', 'GPAY', 1)
+('VIRAT', '2222', 'MALE', '565656', 'GPAY', 1)
+('VIRAT', '2222', 'MALE', '565656', 'GPAY', 1)
+('VIRAT', '2222', 'MALE', '565656', 'GPAY', 1)
+('VIRAT', '2222', 'MALE', '565656', 'GPAY', 0)
+('VIRAT', '2222', 'MALE', '565656', 'GPAY', 0)
+('VIRAT', '2222', 'MALE', '565656', 'GPAY', 0)

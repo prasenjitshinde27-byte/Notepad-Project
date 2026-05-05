@@ -1,0 +1,4 @@
+  else:
+            f = open(file,"w")
+            f.write(TextArea.get(1.0, END))
+            f.close()
